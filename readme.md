@@ -3,9 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E3A8A,100:6D28D9&height=210&section=header&text=Kushaagra%20Singh&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%7C%20Full-Stack%20%7C%20Applied%20AI&descSize=17&descAlignY=60" width="100%" />
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Building+software+that+solves+real+problems;Exploring+the+intersection+of+Software+and+AI;Turning+ideas+into+meaningful+products;Always+learning.+Always+building." alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Building+software+that+solves+real+problems;Exploring+the+intersection+of+Software+and+AI;Turning+ideas+into+meaningful+products;Always+learning.+Always+building." alt="Software Engineering | Applied AI" />
 
 <br/>
 
@@ -17,45 +15,46 @@
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 Who Am I?
 
-I'm a Computer Science and Engineering undergraduate at 
+I'm a **Computer Science and Engineering undergraduate** at 
 **Kalinga Institute of Industrial Technology (KIIT)**, 
 passionate about building software products that address 
-real-world challenges.
+meaningful real-world challenges.
 
-My interests lie at the intersection of **software engineering, 
-backend architecture, cybersecurity, and applied artificial 
-intelligence**.
+I am particularly interested in the intersection of software 
+engineering, backend architecture, cybersecurity, and 
+artificial intelligence.
 
 Through industry internships and collaborative projects, 
 I've gained hands-on experience in full-stack development, 
 relational database design, application security, software 
 testing, healthcare analytics, and AI model integration.
 
-I enjoy understanding a problem from its fundamentals, 
-designing a structured solution, and transforming that 
-solution into a functional product.
+I enjoy understanding problems from their fundamentals, 
+designing structured solutions, and transforming ideas 
+into functional products.
 
 <div align="center">
 
-| 🎓 Education | 💼 Industry Experience | 🏆 Hackathon |
+| 🎓 Academic Background | 💼 Industry Experience | 🏆 Competitive Achievement |
 |:---:|:---:|:---:|
-| B.Tech CSE (2023–2027) | 3 Internships | Top 8 / 700+ Teams |
-| **9.42 CGPA** | Software Development | IIT Delhi |
+| **9.42 / 10 CGPA** | **3 Internships** | **Top 8 / 700+ Teams** |
+| B.Tech CSE · 2023–2027 | Software Development | IIT Delhi Energy Hackathon |
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Engineering Projects
 
-> A collection of products built around real problems, 
-> thoughtful engineering, and meaningful user experiences.
+> Real problems. Thoughtful engineering. Meaningful solutions.
 
-### 🤝 TrustOnes — Freelancer–Client Trust Platform
+### 01 — TrustOnes
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/Shwati-Khilar/TrustOnes/tree/main)
+#### 🤝 Freelancer–Client Trust Platform
+
+[![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shwati-Khilar/TrustOnes/tree/main)
 ![Status](https://img.shields.io/badge/Status-In_Development-EAB308?style=for-the-badge)
 ![Team](https://img.shields.io/badge/Team-2_Developers-6366F1?style=for-the-badge)
 
@@ -65,24 +64,41 @@ Freelance engagements often suffer from payment uncertainty,
 unauthorized use of deliverables, unclear project commitments, 
 and disputes between freelancers and clients.
 
-**The Vision**
+**Our Vision**
 
 TrustOnes aims to establish a structured trust layer throughout 
 the freelance project lifecycle, protecting the interests of 
-both parties.
+both parties rather than simply connecting them.
 
-**Currently Implemented**
+**Current Implementation**
 
-- Dedicated freelancer and client portals.
+- Dedicated client and freelancer portals.
 - Public project discovery and private invitations.
 - Freelancer directory.
 
-**Under Development & Planned**
+**Development Roadmap**
 
 - Structured proposals and project negotiations.
 - Milestone-based payment verification.
-- Preview-first submissions and controlled deliverable release.
-- Approval, revision, and dispute management workflows.
+- Preview-first work submissions.
+- Controlled access to final deliverables.
+- Approval, revision, and dispute resolution workflows.
+
+**Proposed Project Lifecycle**
+
+```mermaid
+flowchart LR
+    A[Project Discovery] --> B[Negotiation]
+    B --> C[Milestone Funding]
+    C --> D[Work Submission]
+    D --> E[Review]
+    E --> F[Payment and Delivery]
+    E --> G[Revision or Dispute]
+```
+
+> The lifecycle above represents the intended product architecture. 
+> Payment, submission, and dispute workflows are under development 
+> or planned.
 
 **Technology Stack**
 
@@ -94,47 +110,76 @@ both parties.
 
 ---
 
-### 🏙️ KNOWALL — Smart Society Management & Civic Services
+### 02 — KNOWALL
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/maskedgojo/KNOWALL)
+#### 🏙️ Smart Society Management & Civic Services
+
+[![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/maskedgojo/KNOWALL)
 ![Status](https://img.shields.io/badge/Status-Implemented-22C55E?style=for-the-badge)
 ![Team](https://img.shields.io/badge/Team-6_Developers-6366F1?style=for-the-badge)
 
 **The Problem**
 
-Residential communities often rely on disconnected applications, 
-physical records, and messaging groups to manage residents, 
-facilities, complaints, and community decisions.
+Residential communities often depend on disconnected applications, 
+physical records, spreadsheets, and messaging groups to manage 
+residents, facilities, complaints, and community decisions.
 
-**The Solution**
+**Our Solution**
 
-A centralized, modular residential management platform that 
-connects residents, society administrators, and simulated 
-civic authorities.
+A centralized residential management platform consisting of six 
+interconnected modules that connect residents, administrators, 
+and simulated civic authorities.
 
-**Six Integrated Modules**
+| System Scope | Details |
+|---|---|
+| Residential Infrastructure | 4 towers |
+| Preconfigured Residential Units | 240 flats |
+| Functional Modules | 6 |
+| Development Team | 6 members |
+
+**Platform Architecture**
+
+```mermaid
+flowchart TD
+    A[KNOWALL Platform] --> B[Identity and Resident Access]
+    B --> C[Communication and Governance]
+    B --> D[Society Operations]
+    B --> E[Locality Intelligence]
+    B --> F[Civic Issue Reporting]
+    B --> G[Authority Resolution]
+    E --> F
+    F --> G
+```
+
+<details>
+<summary><b>Explore all six functional modules</b></summary>
+
+<br/>
 
 | Module | Functionality |
 |---|---|
-| Identity & Resident Access | Authentication, memberships, OCR verification |
+| Identity & Resident Access | Authentication, household memberships and OCR verification |
 | Communication & Governance | Announcements, discussions, polls and proposals |
-| Society Operations | Facility bookings, events and maintenance |
+| Society Operations | Facility bookings, events and maintenance management |
 | Locality Intelligence | Nearby services, community events and alerts |
-| Civic Issue Reporting | Location-based complaints and prioritization |
+| Civic Issue Reporting | Location-based complaints and community prioritization |
 | Authority Resolution | Case assignment, escalation and resolution tracking |
+
+</details>
 
 **My Contribution — Module 1: Identity, OCR & Resident Access**
 
 Designed and implemented the foundational identity and access 
 management module used by the remaining application modules.
 
-- Relational data modelling for 4 towers and 240 preconfigured flats.
+- Relational database modelling for 240 preconfigured flats.
 - Owner, tenant, and family membership management.
-- Session-based authentication, email verification, and CSRF protection.
-- Role-based authorization and protected REST APIs.
-- Surya OCR integration for residential document verification.
-- Administrative approval and invitation-based family onboarding.
-- Database migrations, Swagger API documentation, and Pytest testing.
+- Session-based authentication and email verification.
+- Role-based authorization and CSRF protection.
+- Protected REST APIs and administrative approval workflows.
+- Surya OCR integration for document-assisted verification.
+- Invitation-based family onboarding.
+- Database migrations, Swagger documentation, and Pytest testing.
 
 **Technology Stack**
 
@@ -149,9 +194,11 @@ management module used by the remaining application modules.
 
 ---
 
-### 💊 VeriLabel — AI-Powered Pharmaceutical Label Compliance
+### 03 — VeriLabel
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/maskedgojo/VERILABEL/tree/kush)
+#### 💊 AI-Powered Pharmaceutical Label Compliance
+
+[![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/maskedgojo/VERILABEL/tree/kush)
 ![Status](https://img.shields.io/badge/Status-Working_Prototype-22C55E?style=for-the-badge)
 
 **The Problem**
@@ -160,22 +207,27 @@ Manual pharmaceutical label verification is time-consuming
 and susceptible to inconsistencies in drug names, composition, 
 batch information, expiry dates, and other critical details.
 
-**The Solution**
+**Our Solution**
 
 An AI-powered verification system that extracts pharmaceutical 
 label information and compares it against reference data using 
 multiple validation techniques.
 
-**Core Features**
+**Core Engineering Features**
 
 - GLM-OCR integration through Ollama for local model inference.
 - Automated text extraction from pharmaceutical label images.
-- Multi-strategy validation using four comparison techniques:
-  - Exact matching
-  - Fuzzy matching
-  - Numerical matching
-  - Semantic matching
+- Multi-strategy validation engine.
 - Field-level discrepancy detection and compliance results.
+
+**Validation Strategies**
+
+| Technique | Purpose |
+|---|---|
+| Exact Matching | Identifies direct text matches |
+| Fuzzy Matching | Handles spelling variations and minor text discrepancies |
+| Numerical Matching | Compares numerical pharmaceutical information |
+| Semantic Matching | Evaluates meaning-based text similarities |
 
 **Verification Pipeline**
 
@@ -199,13 +251,13 @@ flowchart LR
 
 ---
 
-## 🛠️ Technical Arsenal
+## 🛠️ Technical Stack
 
 <div align="center">
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=java,python,javascript,typescript" />
+<img src="https://skillicons.dev/icons?i=java,python,javascript,typescript" alt="Java, Python, JavaScript, TypeScript" />
 
 <br/>
 
@@ -213,28 +265,27 @@ flowchart LR
 
 ### Frontend & Backend Development
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,flask,laravel,tailwind" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,flask,laravel,tailwind" alt="React, Next.js, Flask, Laravel, Tailwind CSS" />
 
 ### Databases & ORM
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,prisma" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,prisma" alt="PostgreSQL, MySQL, Prisma" />
 
 <br/>
 
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square)
 ![Eloquent ORM](https://img.shields.io/badge/Eloquent_ORM-FF2D20?style=flat-square)
 
-### AI, Machine Learning & Data
+### Artificial Intelligence & Data
 
 ![Generative AI](https://img.shields.io/badge/Generative_AI-6366F1?style=flat-square)
 ![LLMs](https://img.shields.io/badge/LLMs-8B5CF6?style=flat-square)
 ![AI Agents](https://img.shields.io/badge/AI_Agents-7C3AED?style=flat-square)
 ![OCR](https://img.shields.io/badge/OCR-2563EB?style=flat-square)
 
-<img src="https://skillicons.dev/icons?i=sklearn" />
-
 <br/>
 
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
@@ -242,7 +293,7 @@ flowchart LR
 
 ### Developer Tools & Testing
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman" alt="Git, GitHub, Docker, Postman" />
 
 <br/>
 
@@ -253,37 +304,44 @@ flowchart LR
 
 ### Computer Science Fundamentals
 
-- Data Structures and Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- Operating Systems
-- Cybersecurity
-- Software Development Life Cycle (SDLC)
+| Core Concepts | Engineering Practices |
+|---|---|
+| Data Structures and Algorithms | Software Development Life Cycle |
+| Object-Oriented Programming | Software Testing |
+| Database Management Systems | REST API Development |
+| Operating Systems | Relational Database Design |
+| Cybersecurity | Authentication and Authorization |
 
 ---
 
 ## 💼 Professional Journey
 
 ### VizionForge Technologies Private Limited
-**Software Developer Intern** | Jun 2026 – Oct 2026
+
+**Software Developer Intern**  
+*Jun 2026 – Oct 2026*
 
 - Performed unit and regression testing on Microsoft Power Apps.
 - Validated application workflows against business requirements.
-- Collaborated with the development team and explored 
-  Generative AI and LLM fundamentals through Claude-focused training.
+- Collaborated with the development team on application features.
+- Explored Generative AI and LLM fundamentals through Claude-focused training.
 
 ### D3CODE Health Technologies Pvt. Ltd.
-**Software Developer Intern** | Jan 2026 – Jun 2026
+
+**Software Developer Intern**  
+*Jan 2026 – Jun 2026*
 
 - Developed healthcare analytics dashboards using SQL and Metabase.
 - Implemented dynamic filters, visualizations, and KPI tracking.
 - Optimized SQL queries and supported backend debugging.
 
 ### Acceleron Solutions
-**Management Trainee** | May 2025 – Jul 2025
 
-- Developed an incident-linked document management module 
-  using Laravel and Eloquent ORM.
+**Management Trainee**  
+*May 2025 – Jul 2025*
+
+- Developed an incident-linked document management module using 
+  Laravel and Eloquent ORM.
 - Implemented full-stack application features, authentication, 
   CRUD operations, and server-side validation.
 - Built a node-based workflow editor using JavaScript, SVG, 
@@ -291,16 +349,21 @@ flowchart LR
 
 ---
 
-## 🏆 Beyond the Code
+## 🏆 Achievements & Extracurriculars
 
 - **Top 8 among 700+ teams** — IIT Delhi Energy Hackathon, 
   for an AI-based air pollution solution.
+
 - **Runner-up & Category Winner** — FMAE Moto Student India, Season 3.
+
 - **Second Prize** — Yuva Utsav 2024, ASME KIIT Team.
+
 - Participated in Smart India Hackathon with an AI-based 
   traffic management concept.
+
 - Contributed to an NIR-based diabetes detection prototype 
   using 20+ samples.
+
 - Participated in KIIT Model United Nations and Ideathon.
 
 ---
@@ -316,39 +379,38 @@ flowchart LR
 
 ---
 
-## 📈 GitHub Activity
+## ⚡ Developer Focus
 
-<div align="center">
+### Currently Building
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=maskedgojo&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
+**[TrustOnes — Freelance Trust Platform](https://github.com/Shwati-Khilar/TrustOnes/tree/main)**
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=maskedgojo&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+![Status](https://img.shields.io/badge/Development-Ongoing-EAB308?style=flat-square)
 
-<br/>
+Working towards an end-to-end platform that makes freelance 
+engagements more reliable, transparent, and accountable.
 
-<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maskedgojo&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
+### Engineering Interests
 
-<br/>
+![System Design](https://img.shields.io/badge/System_Design-1E293B?style=flat-square)
+![Backend Architecture](https://img.shields.io/badge/Backend_Architecture-1E293B?style=flat-square)
+![Applied AI](https://img.shields.io/badge/Applied_AI-1E293B?style=flat-square)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-1E293B?style=flat-square)
+![Product Engineering](https://img.shields.io/badge/Product_Engineering-1E293B?style=flat-square)
+![AI Agents](https://img.shields.io/badge/AI_Agents-1E293B?style=flat-square)
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=maskedgojo&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity" />
+### What I'm Working Towards
 
-</div>
+- Building maintainable and secure software systems.
+- Strengthening my problem-solving and system design capabilities.
+- Exploring practical applications of LLMs and AI agents.
+- Transforming real-world problems into meaningful software products.
 
 ---
 
-## 🎯 Currently Exploring
-
-- Backend engineering and system design.
-- Data Structures and Algorithms.
-- Large language models and AI agents.
-- Secure application architecture.
-- Building TrustOnes into a functional end-to-end product.
-
----
-
 <div align="center">
 
-### Let's Build Something Meaningful Together.
+## Let's Build Something Meaningful Together.
 
 I'm open to software engineering opportunities, 
 technical collaborations, and conversations about 
@@ -357,7 +419,11 @@ building impactful products.
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kushaagra-singh)
 [![Email](https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:singhkushaagra2004@gmail.com)
 
-**Always learning. Always building.**
+<br/>
+
+### Build with purpose. Engineer with precision.
+
+*Always learning. Always building.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E3A8A,100:6D28D9&height=100&section=footer" width="100%" />
 
